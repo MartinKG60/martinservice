@@ -35,6 +35,7 @@ body {
   max-width: 380px;
   height: auto;
   display: block;
+  margin: 0 auto;
 }
 
 header {
@@ -160,7 +161,7 @@ footer {
 
 @media (max-width: 600px) {
   .logo {
-    max-width: 220px;
+    max-width: 280px;
   }
 
   .logo-container {
