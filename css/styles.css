@@ -26,6 +26,17 @@ body {
   padding: 80px 24px;
 }
 
+.logo-container {
+  margin-bottom: 60px;
+  text-align: center;
+}
+
+.logo {
+  max-width: 380px;
+  height: auto;
+  display: block;
+}
+
 header {
   max-width: 720px;
 }
@@ -126,6 +137,10 @@ ul li {
 }
 
 @media (max-width: 768px) {
+  .logo {
+    max-width: 280px;
+  }
+
   .about-grid {
     grid-template-columns: 1fr;
     gap: 30px;
@@ -144,6 +159,14 @@ footer {
 }
 
 @media (max-width: 600px) {
+  .logo {
+    max-width: 220px;
+  }
+
+  .logo-container {
+    margin-bottom: 40px;
+  }
+
   h1 {
     font-size: 2.2rem;
   }
