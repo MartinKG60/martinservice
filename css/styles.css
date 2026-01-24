@@ -32,9 +32,27 @@ body {
 }
 
 .logo {
-  max-width: 380px;
-  height: auto;
-  display: block;
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--text);
+  cursor: pointer;
+  display: inline-block;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.logo span {
+  color: #f59e0b;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.logo:hover {
+  transform: scale(1.05);
+  letter-spacing: 2px;
+}
+
+.logo:hover span {
+  color: var(--primary);
+  text-shadow: 0 0 20px rgba(56, 189, 248, 0.5);
 }
 
 header {
