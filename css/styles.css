@@ -28,7 +28,15 @@ body {
 
 .logo-container {
   margin-bottom: 60px;
-  text-align: center;
+  text-align: left;
+  display: flex;
+  justify-content: flex-start;
+}
+
+@media (max-width: 768px) {
+  .logo-container {
+    justify-content: center;
+  }
 }
 
 .logo {
@@ -178,7 +186,7 @@ footer {
 
 @media (max-width: 600px) {
   .logo {
-    max-width: 280px;
+    font-size: 40px;
     margin: 0 auto;
   }
 
